@@ -1,0 +1,8 @@
+{
+  "store": "US Presidents",
+  "url": "See Biography",
+  "footer": {
+    "copy": "Copyright &copy; 2025 The White House Association, inc All rights reserved.",
+    "by": "Developed by {name} {lastname} {code}"
+  }
+}
